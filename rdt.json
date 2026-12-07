@@ -1,0 +1,8 @@
+{
+  "vault_dir": "C:/Users/FITEC SOLUTION/Documents/Obsidian/RDT",
+  "pasta_projetos": "D:/Projects",
+  "projetos": {},
+  "ollama_url": "http://localhost:11434",
+  "modelo": "llama3.2:3b",
+  "dias_adormecido": 3
+}
