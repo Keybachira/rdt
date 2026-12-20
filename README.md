@@ -5,7 +5,7 @@
 
 ```bash
 python rdt.py              # relatório de hoje
-python rdt.py 2026-12-07   # relatório de um dia específico
+python rdt.py 2026-12-07   # relatório de um dia em específico 
 ```
 
 Na primeira execução, o RDT cria o `rdt.json` ao lado do script com os valores por defeito.
