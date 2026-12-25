@@ -30,5 +30,8 @@ Edita o `rdt.json`:
 ```text
 vault/
   Diario/2026-12-07.md   # resumo do dia, por projecto
-  Projetos/nome.md       # histórico do projecto, tag adormecido
+  Projetos/nome.md    
+  
+  DJ
+  # histórico do projecto, tag adormecido
 ```
